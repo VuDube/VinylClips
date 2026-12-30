@@ -1,39 +1,38 @@
-# BJAK — The Passion's Journey | 60s Viral Reel
+# BJAK — The Passion's Journey | Vinyl Collector Reels
 
-Vertical video reel (9:16) promoting the BJAK 3LP gatefold vinyl release on deepArtSounds (dAS020LP).
+Vertical video reels (9:16) promoting the BJAK 3LP gatefold vinyl release on deepArtSounds (dAS020LP).
 
-## Video Specs
+## Videos
+
+### 1. `bjak_passions_journey_reel_60s.mp4` (Original)
+Cinematic reel with text overlays and silent audio track.
 
 | Property | Value |
 |----------|-------|
-| File | `bjak_passions_journey_reel_60s.mp4` |
 | Duration | 60.000s |
-| Resolution | 1080x1920 (9:16 vertical) |
-| Video codec | H.264, yuv420p, 30fps |
-| Audio | AAC silent track (48kHz stereo) — replace with your audio |
-| Size | ~4.7 MB |
+| Resolution | 1080x1920 (9:16) |
+| Video | H.264, yuv420p, 30fps |
+| Audio | AAC silent track (replaceable) |
 
-## Structure
+### 2. `BJAK_THE_PASSIONS_JOURNEY_R1250_60SEC_SILENT_REEL.mp4` (Cinematic Silent)
+Pure cinematic product film — no text overlays, no audio stream. Only text from original product imagery appears.
 
-| Time | Segment | Visuals |
-|------|---------|---------|
-| 0–20s | The Passion's Journey | Front cover → gatefold → colored vinyl records |
-| 20–40s | Groove Train | Vinyl close-ups → back cover tracklist |
-| 40–60s | Windchimes | Gatefold forest reveal → flat-lay → CTA lockup |
+| Property | Value |
+|----------|-------|
+| Duration | 60.000s (1800 frames) |
+| Resolution | 1080x1920 (9:16) |
+| Video | H.264 High, yuv420p, 30fps, SAR 1:1 |
+| Audio | None (zero audio streams) |
+| Container | MP4, faststart |
+| Size | ~20 MB |
 
-## Overlays
-
-- Gold (#D8B15A) + white text, Inter font family
-- "BJAK / THE PASSION'S JOURNEY" title card
-- "TRACK 2: GROOVE TRAIN" / "Hypnotic Peak-Time Underground House"
-- "CONDITION: NEAR MINT (NM)" / "OUT NOW ON DEEPARTSOUNDS / Link in Bio"
-
-## Replacing the Audio
-
-The video ships with a silent AAC track. To add your audio:
-
-```bash
-# Extract your 3 audio windows and crossfade, then mux:
-ffmpeg -i bjak_passions_journey_reel_60s.mp4 -i your_mastered_audio.aac \
-  -c:v copy -c:a copy -map 0:v -map 1:a -shortest output.mp4
-```
+**Scene breakdown:**
+| Time | Scene | Visual |
+|------|-------|--------|
+| 0–5s | Hook | Dark macro vinyl push-in |
+| 5–12s | Collector's Edition | Front cover reveal |
+| 12–20s | Gatefold | Forest interior pan |
+| 20–30s | Three-Disc Reveal | Colored vinyl lateral track |
+| 30–40s | Premium Details | Turntable push-in |
+| 40–52s | Hero Shot | Full flat-lay pull-back |
+| 52–60s | Final Frame | Hero product push-in |
